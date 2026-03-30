@@ -1,0 +1,29 @@
+# Core graph database
+neo4j==5.28.3
+
+# LLM clients
+ollama==0.4.7
+anthropic==0.40.0
+openai==1.57.4
+
+# Data & NLP
+datasets==3.2.0
+sentence-transformers==3.3.1
+langchain==0.3.14
+langchain-community==0.3.14
+
+# Pydantic (v2 required)
+pydantic==2.10.4
+
+# API framework
+fastapi==0.115.6
+uvicorn==0.34.0
+
+# Utilities
+python-dotenv==1.0.1
+pandas==2.2.3
+tqdm==4.67.1
+scikit-learn==1.6.0
+
+# Numeric (usually installed with sentence-transformers, pinned for stability)
+numpy>=1.26,<3.0

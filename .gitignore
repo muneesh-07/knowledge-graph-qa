@@ -1,0 +1,15 @@
+kg_frontend/node_modules/
+node_modules/
+.cache/
+dist/
+build/
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+data/raw/
+data/processed/
+*.egg-info/
+.pytest_cache/
