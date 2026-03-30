@@ -3,7 +3,7 @@
 GraphRAG-powered Q&A over company documents using Neo4j + Ollama (free).
 
 ## Stack
-- **LLM**: Ollama + llama3.1 (free, local) / Claude / OpenAI
+- **LLM**: Ollama + mistral (free, local) / Claude / OpenAI
 - **Graph DB**: Neo4j Desktop
 - **Dataset**: Re-DocRED (Hugging Face)
 - **Python**: 3.12
